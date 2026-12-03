@@ -168,7 +168,7 @@ def crear_grafica(opcion):
 
 app = Dash(__name__, external_stylesheets=[dbc.themes.LUX])
 mytitle = dcc.Markdown(children='# Ataques de tiburón en el mundo: ¿dónde, cuándo y qué tan peligrosos son?')
-integrantes = dcc.Markdown(children='**Integrantes:** Valentina Chiapa  · Arlet Velázquez  \n'
+integrantes = dcc.Markdown(children='**Integrantes:** Valentina Marin Chiapa (A01707071) · Arlet Velázquez  \n'
                                     'Datos: [Global Shark Attacks (Kaggle)]'
                                     '(https://www.kaggle.com/datasets/teajay/global-shark-attacks)')
 dropdown = dcc.Dropdown(options=list(titulos.keys()), value='1. Ataques por año', clearable=False)

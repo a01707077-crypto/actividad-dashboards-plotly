@@ -6,7 +6,7 @@ Actividad de la materia **UF5. Visualización de datos**. Analizamos más de 6,0
 
 | Nombre | Matrícula |
 |---|---|
-| Valentina Marin| Chiapa | 
+| Valentina Marin Chiapa | 
 | Arlet  | Velázquez  |
 
 ## Dataset
@@ -15,13 +15,13 @@ Actividad de la materia **UF5. Visualización de datos**. Analizamos más de 6,0
 
 Usamos el archivo `attacks.csv`, con datos del **Global Shark Attack File** del Shark Research Institute. Tiene 6,301 incidentes reales hasta junio de 2018, con país, región, año, hora, actividad de la víctima, sexo, edad, tipo de incidente, especie del tiburón y si el ataque fue fatal.
 
-Lo elegimos porque es un dataset **real y poco común** (no es de tutorial) y porque **México ocupa el 8.° lugar mundial** en ataques, con una de las tasas de muerte más altas. Además, los datos se capturaron a mano, así que fue un buen reto de limpieza.
+Lo elegimos porque es un dataset porque **México ocupa el 8.° lugar mundial** en ataques, con una de las tasas de muerte más altas. Además, los datos se capturaron a mano, así que fue un buen reto de limpieza.
 
 
 
 ## Cómo está construido el dashboard
 
-Siguiendo lo visto en clase, el dashboard se basa en los 3 conceptos de toda app de Dash:
+El dashboard se basa en los 3 conceptos de toda app de Dash:
 
 * **Components:** `dcc.Markdown` (título, integrantes y descripción), `dcc.Dropdown` (selección de gráfica) y `dcc.Graph` (la figura).
 * **Layout:** `dbc.Container` con `dbc.Row` y `dbc.Col` de **Dash Bootstrap Components** (tema `LUX`).

@@ -6,7 +6,7 @@ Actividad de la materia **UF5. Visualización de datos**. Analizamos más de 6,0
 
 | Nombre | Matrícula |
 |---|---|
-| Valentina | Chiapa | 
+| Valentina Marin| Chiapa | 
 | Arlet  | Velázquez  |
 
 ## Dataset

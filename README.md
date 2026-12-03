@@ -1,15 +1,15 @@
-# 🦈 Ataques de tiburón en el mundo — DASHboards y Plotly
+#  Ataques de tiburón en el mundo — DASHboards y Plotly
 
 Actividad de la materia **UF5. Visualización de datos**. Analizamos más de 6,000 incidentes entre tiburones y personas registrados en el Global Shark Attack File con **Plotly Express**, y construimos un **dashboard interactivo con Dash** donde se puede elegir cuál de las 10 gráficas ver.
 
-## 👩‍💻 Integrantes
+## Integrantes
 
 | Nombre | Matrícula |
 |---|---|
-| Valentina [Apellidos] | [Matrícula] |
-| Arlet [Apellidos] | [Matrícula] |
+| Valentina | Chiapa | 
+| Arlet  | Velázquez  |
 
-## 📊 Dataset
+## Dataset
 
 **Global Shark Attacks**: https://www.kaggle.com/datasets/teajay/global-shark-attacks
 
@@ -17,16 +17,9 @@ Usamos el archivo `attacks.csv`, con datos del **Global Shark Attack File** del 
 
 Lo elegimos porque es un dataset **real y poco común** (no es de tutorial) y porque **México ocupa el 8.° lugar mundial** en ataques, con una de las tasas de muerte más altas. Además, los datos se capturaron a mano, así que fue un buen reto de limpieza.
 
-## 📁 Contenido del repositorio
 
-| Archivo | Descripción |
-|---|---|
-| `Analisis_Tiburones_Plotly.ipynb` | Notebook con la limpieza, el análisis exploratorio, los esquemas de color y las 10 gráficas, cada una con su interpretación |
-| `dashboard_tiburones.py` | Dashboard en Dash: un `Dropdown` para elegir la gráfica, que actualiza la figura, su título y la descripción en `Markdown` |
-| `attacks.csv` | Datos descargados de Kaggle |
-| `requirements.txt` | Librerías necesarias |
 
-## 🧩 Cómo está construido el dashboard
+## Cómo está construido el dashboard
 
 Siguiendo lo visto en clase, el dashboard se basa en los 3 conceptos de toda app de Dash:
 
@@ -34,7 +27,7 @@ Siguiendo lo visto en clase, el dashboard se basa en los 3 conceptos de toda app
 * **Layout:** `dbc.Container` con `dbc.Row` y `dbc.Col` de **Dash Bootstrap Components** (tema `LUX`).
 * **Callback:** una función que recibe la opción del `Dropdown` (**Input**) y regresa la gráfica con su título y la descripción debajo (**Outputs**).
 
-## 🎨 Esquemas de color
+## Esquemas de color
 
 Todas las paletas parten de un azul marino (`#1F547A`), y en todo el análisis **el coral significa "fatal"**:
 
@@ -44,7 +37,7 @@ Todas las paletas parten de un azul marino (`#1F547A`), y en todo el análisis *
 * **Triádico:** azul, magenta y verde lima, para 3 países.
 * **Análogo:** tonos entre turquesa e índigo, para varias categorías.
 
-## 📈 Las 10 gráficas
+##  Las 10 gráficas
 
 | # | Tipo | Pregunta |
 |---|---|---|
@@ -59,7 +52,7 @@ Todas las paletas parten de un azul marino (`#1F547A`), y en todo el análisis *
 | 9 | Sunburst | ¿Qué actividad es más peligrosa? |
 | 10 | Mapa de calor | ¿Los ataques son menos mortales que antes? |
 
-## ▶️ Cómo ejecutarlo
+## Cómo ejecutarlo
 
 ```bash
 pip install -r requirements.txt
@@ -70,7 +63,7 @@ Después abrir en el navegador: http://127.0.0.1:8050
 
 Para el notebook, abrir `Analisis_Tiburones_Plotly.ipynb` en Jupyter, VS Code o Google Colab (en Colab hay que subir primero el archivo CSV).
 
-## 📌 Principales hallazgos
+## Principales hallazgos
 
 1. Los ataques no fatales llegaron a su récord en 2015, pero la proporción de muertes bajó de 59% (1900s) a 8% (2010s).
 2. EE. UU., Australia y Sudáfrica suman el 66% de los ataques.
